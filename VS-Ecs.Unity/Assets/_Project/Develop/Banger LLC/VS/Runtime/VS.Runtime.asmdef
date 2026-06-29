@@ -1,0 +1,32 @@
+{
+    "name": "UEPT.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "UEPT.Shared",
+        "UEPT.Backend",
+        "UniTask",
+        "VContainer",
+        "Pool",
+        "DCFApixels.DebugX",
+        "LitMotion",
+        "LitMotion.Extensions",
+        "LitMotion.Editor",
+        "LightSide.UniText",
+        "ZString"
+    ],
+    "includePlatforms": [
+        "Android",
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "R3.dll",
+        "ZLinq.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
