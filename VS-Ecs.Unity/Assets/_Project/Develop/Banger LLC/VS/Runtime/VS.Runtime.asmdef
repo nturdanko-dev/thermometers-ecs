@@ -12,7 +12,9 @@
         "LitMotion.Extensions",
         "LitMotion.Editor",
         "LightSide.UniText",
-        "ZString"
+        "ZString",
+        "FFS.StaticPack",
+        "FFS.StaticEcs"
     ],
     "includePlatforms": [
         "Android",

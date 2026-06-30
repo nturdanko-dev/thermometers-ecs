@@ -1,6 +1,8 @@
 using System;
+using FFS.Libraries.StaticEcs;
 using VContainer;
 using VContainer.Unity;
+using VS.Runtime.Core.ECS;
 
 namespace VS.Runtime.Core
 {
@@ -15,26 +17,20 @@ namespace VS.Runtime.Core
 
         public void Initialize()
         {
-            // INSTALL ECS WORLD HERE
+            GameWorld.Create(WorldConfig.Default());
+            GameWorld.Types().RegisterAll();
+            GameWorld.Initialize();
+
+            GameSystems.Create();
+            GameSystems.Initialize();
         }
 
-        public void FixedTick()
-        {
-            
-        }
+        public void Tick() => GameSystems.Update();
 
-        public void Tick()
-        {
-            
-        }
+        public void FixedTick() { }
 
-        public void LateTick()
-        {
-            
-        }
+        public void LateTick() { }
 
-        public void Dispose()
-        {
-        }
+        public void Dispose() => GameWorld.Destroy();
     }
 }

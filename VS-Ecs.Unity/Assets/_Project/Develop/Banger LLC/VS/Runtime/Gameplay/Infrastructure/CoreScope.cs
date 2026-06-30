@@ -4,6 +4,7 @@ using VContainer.Unity;
 using VS.Core.Configs.Features;
 using VS.Runtime.Core.Infrastructure;
 using VS.Runtime.Core.Interfaces;
+using VS.Runtime.Core.Services;
 using VS.Runtime.Core.UI;
 using VS.Runtime.Core.Views;
 using VS.Runtime.Services.Input;
@@ -28,8 +29,9 @@ namespace VS.Runtime.Core
             builder.RegisterInstance(_popupSourceConfig).As<IViewSourceProvider>();
             builder.Register<IPopupService, PopupService>(Lifetime.Scoped);
             builder.Register<InputService>(Lifetime.Singleton).AsImplementedInterfaces();
+            builder.Register<ILevelService, LevelService>(Lifetime.Singleton);
             builder.RegisterEntryPoint<CoreFlow>();
-            
+
             //TODO: vm to factories
             builder.Register<ResultPopupViewModel>(Lifetime.Singleton).As<IInitializable, ResultPopupViewModel>();
         }

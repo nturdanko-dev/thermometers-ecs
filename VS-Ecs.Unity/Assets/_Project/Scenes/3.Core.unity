@@ -187,15 +187,11 @@ MonoBehaviour:
     TypeName: 
   autoRun: 1
   autoInjectGameObjects: []
-  _resourcesContainer: {fileID: 11400000, guid: 8c8fafba79c70404cbb6b6b3184a2999, type: 2}
-  _shootingConfig: {fileID: 11400000, guid: 2b8f5086867eb492ab0d53ccce7fd88d, type: 2}
-  _gridSettingsConfig: {fileID: 11400000, guid: 4cf6445c993af4755925565df1c96e97, type: 2}
-  _gameplayRulesConfig: {fileID: 11400000, guid: 5751816da3049499da0fa0e33d486c7f, type: 2}
-  _sessionSettingsConfig: {fileID: 11400000, guid: 17c5fa52ba5cf48b483b321ec2211044, type: 2}
   _inputHandler: {fileID: 4602340311610970921}
   _refs: {fileID: 1202160333877432493}
   _levelView: {fileID: 1813649382}
   _popupSourceConfig: {fileID: 11400000, guid: 50e61e3dc325a4a5aa7ba04183817475, type: 2}
+  _levelJson: {fileID: 4900000, guid: 9ce58b085aff04c56b20fe7d9520c9eb, type: 3}
 --- !u!223 &1462473238 stripped
 Canvas:
   m_CorrespondingSourceObject: {fileID: 6360272991316720645, guid: f58d9e6c3ad1544c681e5fcd263715d4, type: 3}
@@ -281,7 +277,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1813649382 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1123202126952883732, guid: 6d823d75befeb42bb8081ee3c094e753, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2188227951045637932, guid: 6d823d75befeb42bb8081ee3c094e753, type: 3}
   m_PrefabInstance: {fileID: 1813649380}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
@@ -289,7 +285,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4e95f8e701ec418089dee19dcf0327d1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: UEPT.Runtime::VS.Runtime.Core.Views.LevelView
 --- !u!1001 &1202160333877432492
 PrefabInstance:
   m_ObjectHideFlags: 0
