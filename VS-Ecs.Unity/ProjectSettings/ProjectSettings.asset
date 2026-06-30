@@ -873,7 +873,7 @@ PlayerSettings:
     PS5: 
     QNX: 
     Stadia: DOTWEEN
-    Standalone: DEBUGX_DISABLE_INBUILD;DEBUGX_ENABLE_PHYSICS3D
+    Standalone: DEBUGX_DISABLE_INBUILD;DEBUGX_ENABLE_PHYSICS3D;UNITEXT
     VisionOS: 
     WebGL: 
     Windows Store Apps: 
